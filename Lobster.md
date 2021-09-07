@@ -10,4 +10,4 @@ If they are killed via a magmablock underwater, they will instead drop:
 
 Every 20 minutes while loaded, they will malt, causing them to drop a Lobster Shell. Lobsters can be bucketed.
 
-![Transparent render of the brown lobster](https://cdn.discordapp.com/attachments/486536402474106905/884619513428058152/lobster.png)
+![The three colors of the lobster](https://cdn.discordapp.com/attachments/486536402474106905/884622903629455451/unknown.png)
