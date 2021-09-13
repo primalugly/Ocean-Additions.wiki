@@ -1,0 +1,1 @@
+The King's Claw is a new item dropped by the [Ocean King](https://github.com/primalugly/Ocean-Additions/wiki/Ocean-King).
