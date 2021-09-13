@@ -5,5 +5,5 @@ The King's Claw is a new item dropped by the [Ocean King](https://github.com/pri
 When right clicked, the King's Claw will shoot a projectile that knocks back mobs that it hits by a far distance, it however does not do any damage.
 The King's Claw has four uses before it breaks, it can be repaired by right clicking it once more with a [Lobster Shell](https://github.com/primalugly/Ocean-Additions/wiki/Lobster-Shell) in the player's inventory.
 
-![](https://user-images.githubusercontent.com/41960298/133159379-2b3021e2-12eb-47cd-b77c-3abf464cda9e.png)
+                     ![](https://user-images.githubusercontent.com/41960298/133159379-2b3021e2-12eb-47cd-b77c-3abf464cda9e.png)
 A Broken King's Claw
