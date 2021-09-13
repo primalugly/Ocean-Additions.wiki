@@ -1,0 +1,1 @@
+Lobster Shell is a new item dropped by [Lobsters](https://github.com/primalugly/Ocean-Additions/wiki/Lobster)
