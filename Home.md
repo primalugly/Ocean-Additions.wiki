@@ -1,2 +1,4 @@
 Welcome to the Ocean-Additions wiki, the wiki containing all documentation for the Minecraft Java Datapack Ocean Additions.
-To visit any page, look below on on the sidebar.
+To visit any page, look at the sidebar.
+
+[](https://user-images.githubusercontent.com/41960298/133359766-5357994c-dc54-46ce-8bb1-7aa8f9835e2c.png)
