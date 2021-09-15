@@ -7,3 +7,5 @@
 [Items](https://github.com/primalugly/Ocean-Additions/wiki/Items)
 * [Lobster Shell](https://github.com/primalugly/Ocean-Additions/wiki/Lobster-Shell)
 * [King's Claw](https://github.com/primalugly/Ocean-Additions/wiki/King's-Claw)
+* [Ocean King Armor](https://github.com/primalugly/Ocean-Additions/wiki/Ocean-King-Armor)
+* [Ocean King Armor Repair Kit](https://github.com/primalugly/Ocean-Additions/wiki/Ocean-King-Armor-Repair-Kit)
