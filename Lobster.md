@@ -12,4 +12,4 @@ Every 20 minutes while loaded, they will malt, causing them to drop a [Lobster S
 ***
 
 ![](https://cdn.discordapp.com/attachments/486536402474106905/884622903629455451/unknown.png)
-The three colors of the lobster
+_The three colors of the lobster_
