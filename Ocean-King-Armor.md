@@ -28,4 +28,4 @@ The Armor set can be repaired with mending or with a [Ocean King Armor Repair Ki
 ***
 
 ![](https://user-images.githubusercontent.com/41960298/133359124-55a43b2c-fe8d-4f0e-88fb-557c493af7ff.png)
-Render of the Ocean King Armor set on an Armor Stand
+_Render of the Ocean King Armor set on an Armor Stand_
