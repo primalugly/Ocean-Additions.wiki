@@ -21,3 +21,8 @@ When a player wearing the Armor is submerged underwater, these stats change.
 * Ocean King Boots: Armor : 3, Armor Toughness : 3, Attack Speed : .5, Durability: 380
 
 ***
+
+The Armor set can be enchanted with all vanilla armor enchantments
+
+The Armor set can be repaired with mending or with a [Ocean King Armor Repair Kit](https://github.com/primalugly/Ocean-Additions/wiki/Ocean-King-Armor-Repair-Kit)
+***
