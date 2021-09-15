@@ -8,7 +8,7 @@ If they are killed via a magmablock underwater, they will instead drop:
 * [Boiled Lobster](https://github.com/primalugly/Ocean-Additions/wiki/Boiled-Lobster)
 * [Lobster Shell](https://github.com/primalugly/Ocean-Additions/wiki/Lobster-Shell)
 ***
-Every 20 minutes while loaded, they will malt, causing them to drop a [Lobster Shell](https://github.com/primalugly/Ocean-Additions/wiki/Lobster-Shell). Lobsters can be bucketed.
+Every 20 minutes while loaded, they will malt, causing them to drop a [Lobster Shell](https://github.com/primalugly/Ocean-Additions/wiki/Lobster-Shell). Lobsters can be [bucketed](https://github.com/primalugly/Ocean-Additions/wiki/Bucket-of-Lobster).
 ***
 
 ![](https://cdn.discordapp.com/attachments/486536402474106905/884622903629455451/unknown.png)
