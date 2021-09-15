@@ -1,4 +1,4 @@
-Ocean King Armor Repair Kit is a new item found in [Buried Treasure].
+Ocean King Armor Repair Kit is a new item found in [Buried Treasure](https://minecraft.fandom.com/wiki/Buried_Treasure).
 
 ![](https://user-images.githubusercontent.com/41960298/133505649-cab6a2e6-24b6-49ce-97a6-bf62d6c3b060.png)
 ***
