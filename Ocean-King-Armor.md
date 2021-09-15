@@ -26,3 +26,6 @@ The Armor set can be enchanted with all vanilla armor enchantments
 
 The Armor set can be repaired with mending or with a [Ocean King Armor Repair Kit](https://github.com/primalugly/Ocean-Additions/wiki/Ocean-King-Armor-Repair-Kit)
 ***
+
+![](https://user-images.githubusercontent.com/41960298/133359124-55a43b2c-fe8d-4f0e-88fb-557c493af7ff.png)
+Render of the Ocean King Armor set on an Armor Stand
