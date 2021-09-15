@@ -2,7 +2,7 @@ Ocean King Armor is a new armor set that is dropped by the [Ocean King](https://
 
 ![](https://user-images.githubusercontent.com/41960298/133358296-076701b3-bba1-4487-8cb8-5ab734cb4e78.png)
 ***
-Base armor stats are as follows:
+Base stats are as follows:
 * Ocean King Helmet: Armor : 2, Durability: 340
 
 * Ocean King Chestplate: Armor : 5, Durability: 500
@@ -10,3 +10,14 @@ Base armor stats are as follows:
 * Ocean King Leggings: Armor : 4, Durability: 450
 
 * Ocean King Boots: Armor : 1, Durability: 380
+
+When a player wearing the Armor is submerged underwater, these stats change.
+* Ocean King Helmet: Armor : 3, Armor Toughness : 3, Attack Speed : .5, Durability: 340
+
+* Ocean King Chestplate: Armor : 8, Armor Toughness : 3, Attack Speed : .5, Durability: 500
+
+* Ocean King Leggings: Armor : 6, Armor Toughness : 3, Attack Speed : .5, Durability: 450
+
+* Ocean King Boots: Armor : 3, Armor Toughness : 3, Attack Speed : .5, Durability: 380
+
+***
