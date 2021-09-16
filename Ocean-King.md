@@ -12,7 +12,7 @@ The Ocean King has:
 
 The Ocean King has three different attacks that it can do.
 
-**Flurry**:
+* **Flurry**:
 * * if a player is in a range of 3 blocks, the Ocean King will start its flurry attack
 * * Launches 4 punches, with each punch it moves closer to the player
 * * Each punch has a base damage of 6 (3 hearts)
