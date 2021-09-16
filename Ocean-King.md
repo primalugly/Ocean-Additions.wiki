@@ -11,10 +11,7 @@ The Ocean King has:
 * 50 Block follow range
 
 The Ocean King has three different attacks that it can do.
-[]()
-[]()
-[]()
-[]()
+> 
 **Flurry**:
 * if a player is in a range of 3 blocks, the Ocean King will start its Flurry attack
 * Launches 4 punches, with each punch it moves closer to the player
