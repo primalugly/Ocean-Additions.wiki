@@ -11,4 +11,5 @@ The Ocean King is a new boss mob that can be summoned with an [Ocean Core](https
 _Ocean King Idle_
 
 ![](https://user-images.githubusercontent.com/41960298/133695029-a59a23fb-8892-4786-bf95-5fde88e6d219.gif)
+
 _Ocean King Flurry Attack_
