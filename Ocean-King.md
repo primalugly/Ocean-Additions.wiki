@@ -10,12 +10,15 @@ The Ocean King has:
 * 0.3 Movement speed
 * 50 Block follow range
 
+***
+
 The Ocean King has three different attacks that it can do.
-> 
+
+ 
 **Flurry**:
-* if a player is in a range of 3 blocks, the Ocean King will start its Flurry attack
-* Launches 4 punches, with each punch it moves closer to the player
-* Each punch has a base damage of 6 (3 hearts)
+---if a player is in a range of 3 blocks, the Ocean King will start its Flurry attack
+---Launches 4 punches, with each punch it moves closer to the player
+---Each punch has a base damage of 6 (3 hearts)
 
 
 **Charged Punch**:
