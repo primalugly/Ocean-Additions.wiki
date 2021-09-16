@@ -1,10 +1,10 @@
 [Home](https://github.com/primalugly/Ocean-Additions/wiki)
 
-[Mobs](https://github.com/primalugly/Ocean-Additions/wiki/Mobs)
+Mobs
 * [Lobster](https://github.com/primalugly/Ocean-Additions/wiki/Lobster)
 * [Ocean King](https://github.com/primalugly/Ocean-Additions/wiki/Ocean-King)
 
-[Items](https://github.com/primalugly/Ocean-Additions/wiki/Items)
+Items
 * [Bucket of Lobster](https://github.com/primalugly/Ocean-Additions/wiki/Bucket-of-Lobster)
 * [Lobster Shell](https://github.com/primalugly/Ocean-Additions/wiki/Lobster-Shell)
 * [Lobster Meat](https://github.com/primalugly/Ocean-Additions/wiki/Lobster-Meat)
@@ -13,3 +13,10 @@
 * [King's Claw](https://github.com/primalugly/Ocean-Additions/wiki/King's-Claw)
 * [Ocean King Armor](https://github.com/primalugly/Ocean-Additions/wiki/Ocean-King-Armor)
 * [Ocean King Armor Repair Kit](https://github.com/primalugly/Ocean-Additions/wiki/Ocean-King-Armor-Repair-Kit)
+
+Other
+* [Installation](https://github.com/primalugly/Ocean-Additions/wiki/Installation)
+* [Commands](https://github.com/primalugly/Ocean-Additions/wiki/Commands)
+* [Compatability](https://github.com/primalugly/Ocean-Additions/wiki/Compatability)
+* [Known Bugs](https://github.com/primalugly/Ocean-Additions/wiki/Known-bugs)
+* [Discord Server](https://discord.gg/UY6mAcMxsH)
