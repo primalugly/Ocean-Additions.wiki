@@ -6,7 +6,7 @@ The Ocean King is a new boss mob that can be summoned with an [Ocean Core](https
 ***
 Upon being summoned the weather will turn to thunder and remain that way for the rest of the fight.
 
-The boss theme [March of the Ocean King]() Will play once the Ocean King's summoning animation is finished.
+The boss theme [March of the Ocean King](https://user-images.githubusercontent.com/41960298/133702661-3dd00926-3fd9-49b1-804d-e60cff34d66f.mp4) Will play once the Ocean King's summoning animation is finished.
 
 The Ocean King has:
 * 200 + a constant Regeneration II
