@@ -41,8 +41,14 @@ _Ocean King Flurry Attack_
 
 ***
 
-Upon death the ocean king will drop experience orbs totaling to ~300 experience points, additionally the Ocean King will drop 5 items, each of which having a 27% chance to be a [King's Claw](https://github.com/primalugly/Ocean-Additions/wiki/King's-claw) or an Armor piece of the a [Ocean King Armor set](https://github.com/primalugly/Ocean-Additions/wiki/Ocean-King-Armor)
+Upon death the ocean king will drop experience orbs totaling to ~300 experience points, additionally the Ocean King will drop 5 items, each of which having a 27% chance to be a [King's Claw](https://github.com/primalugly/Ocean-Additions/wiki/King's-claw) or an Armor piece of the [Ocean King Armor set](https://github.com/primalugly/Ocean-Additions/wiki/Ocean-King-Armor).
+
+*** 
 
 ![](https://user-images.githubusercontent.com/41960298/133694237-75ef661d-2c92-428e-ac86-7f8e4a1e1a48.gif)
 
 _Ocean King Idle_
+
+![](https://user-images.githubusercontent.com/41960298/133703116-7e2a0018-7171-4e46-bc83-51b13717d34d.png)
+
+_Render of the Ocean King_
