@@ -13,14 +13,26 @@ The Ocean King has:
 The Ocean King has three different attacks that it can do.
 
 * **Flurry**:
-* * if a player is in a range of 3 blocks, the Ocean King will start its flurry attack
+* * if a player is in a range of 3 blocks, the Ocean King will start its Flurry attack
 * * Launches 4 punches, with each punch it moves closer to the player
 * * Each punch has a base damage of 6 (3 hearts)
 
-![](https://user-images.githubusercontent.com/41960298/133694237-75ef661d-2c92-428e-ac86-7f8e4a1e1a48.gif)
+* **Charged Punch**:
+* * if a player is in a range of 8-9 blocks, the Ocean King will start its Charged Punch attack
+* * Charges 1 punch which will move the Ocean King 7 blocks closer to the player and align itself with the player on the Y-axis
+* * The punch has a base damage of 15 (7.5 hearts)
 
-_Ocean King Idle_
+* **Charge**:
+* * if a player is in a range greater than 15 blocks, the Ocean King will start to charge at the player
+* * In this state the Ocean King's movement speed is more than doubled
+* * Once the player is in range the Ocean King will launch a swift punch with a base damage of 40 (20 hearts)
 
 ![](https://user-images.githubusercontent.com/41960298/133695029-a59a23fb-8892-4786-bf95-5fde88e6d219.gif)
 
 _Ocean King Flurry Attack_
+
+***
+
+![](https://user-images.githubusercontent.com/41960298/133694237-75ef661d-2c92-428e-ac86-7f8e4a1e1a48.gif)
+
+_Ocean King Idle_
