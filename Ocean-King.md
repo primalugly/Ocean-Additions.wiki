@@ -17,10 +17,12 @@ The Ocean King has three different attacks that it can do.
 * * Launches 4 punches, with each punch it moves closer to the player
 * * Each punch has a base damage of 6 (3 hearts)
 
+
 * **Charged Punch**:
 * * if a player is in a range of 8-9 blocks, the Ocean King will start its Charged Punch attack
 * * Charges 1 punch which will move the Ocean King 7 blocks closer to the player and align itself with the player on the Y-axis
 * * The punch has a base damage of 15 (7.5 hearts)
+
 
 * **Charge**:
 * * if a player is in a range greater than 15 blocks, the Ocean King will start to charge at the player
