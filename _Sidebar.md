@@ -20,3 +20,4 @@ Other
 * [Compatability](https://github.com/primalugly/Ocean-Additions/wiki/Compatability)
 * [Known Bugs](https://github.com/primalugly/Ocean-Additions/wiki/Known-bugs)
 * [Discord Server](https://discord.gg/UY6mAcMxsH)
+* [Renders](https://github.com/primalugly/Ocean-Additions/wiki/Renders)
