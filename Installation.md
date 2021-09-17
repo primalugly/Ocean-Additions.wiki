@@ -29,4 +29,5 @@ In game, click the **Options** button then the **Resource Packs...** button. Cli
 
 ***
 To check to make sure everything is correctly installed, enter the world and open the Advancements tab from the Game Menu, click the tab that has the green book/ the tab that is labeled Installed Datapacks, if the icon below is seen, the datapack is installed.
+
 ![](https://user-images.githubusercontent.com/41960298/133704768-e053ed39-b54b-45cc-9eb7-78d71c51357a.png)
