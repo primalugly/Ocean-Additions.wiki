@@ -1,4 +1,4 @@
-To Open the [wiki](https://github.com/primalugly/Ocean-Additions/wiki). use **/trigger oa.wiki** to send a chat message containing a link (Can be used by all players)
+To Open the [wiki](https://github.com/primalugly/Ocean-Additions/wiki), use **/trigger oa.wiki** to send a chat message containing a link (Can be used by all players)
 
 ***
 
