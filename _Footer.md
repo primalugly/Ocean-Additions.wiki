@@ -9,6 +9,7 @@ Items
 * [Lobster Shell](https://github.com/primalugly/Ocean-Additions/wiki/Lobster-Shell)
 * [Lobster Meat](https://github.com/primalugly/Ocean-Additions/wiki/Lobster-Meat)
 * [Boiled Lobster](https://github.com/primalugly/Ocean-Additions/wiki/Boiled-Lobster)
+* [Lobster Spawn Egg](https://github.com/primalugly/Ocean-Additions/wiki/Lobster-Spawn-Egg)
 * [Ocean Core](https://github.com/primalugly/Ocean-Additions/wiki/Ocean-Core)
 * [King's Claw](https://github.com/primalugly/Ocean-Additions/wiki/King's-Claw)
 * [Ocean King Armor](https://github.com/primalugly/Ocean-Additions/wiki/Ocean-King-Armor)
