@@ -18,7 +18,9 @@ For a server or already created world:
 Drag **Ocean_Additions_Datapack.zip** into the /datapacks/ folder at the root of your world, this can be accessed by selecting (not playing) the world to install on the world selection menu in-game, clicking the edit button at the bottom of the screen and the **Open World Folder** button, if you are using a server, the root of you world can be most likely found in the folder manager.
 
 Enter the world and use **/reload** twice
+
 **MAKE SURE TO USE /reload UPON LOADING THE DATAPACK ATLEAST TWICE**
+
 ***
 For a new world, click the Data Packs button on the world creation menu and **Open Pack Folder**, drag **Ocean_Additions_Datapack.zip** into the opened folder and return to minecraft to add **Ocean_Additions_Datapack.zip** to the **Selected** column.
 
