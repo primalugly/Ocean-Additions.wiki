@@ -1,3 +1,6 @@
+IF YOU DOWNLOADED THIS DATAPACK FROM https://www.kingminecraftmod.com/ocean-additions-data-pack/ THEN YOU HAVE DOWNLOADED FROM A SOURCE THAT STEALS CREATORS' WORK
+
+
 Welcome to the Ocean-Additions wiki, the wiki containing all documentation for the Minecraft Java Datapack Ocean Additions.
 To visit any page, look at the sidebar.
 
