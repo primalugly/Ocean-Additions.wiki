@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/41960298/139723326-de5ff8cc-dcb2-471c-8301-71fe5f3ab48e.png)
+![](https://user-images.githubusercontent.com/41960298/139723717-3a5f6119-9bf9-4c7c-b35f-7a4be35a617e.png)
 
 Welcome to the Ocean-Additions wiki, the wiki containing all documentation for the Minecraft Java Datapack Ocean Additions.
 To visit any page, look at the sidebar.
