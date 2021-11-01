@@ -2,7 +2,10 @@
 
 If you wish to support the original creator(me, Primalugly) then upvote and use the download links here:
 https://www.planetminecraft.com/data-pack/ocean-additions/
+
 https://datapackcenter.com/projects/ocean-additions.324/
+
+***
 
 Welcome to the Ocean-Additions wiki, the wiki containing all documentation for the Minecraft Java Datapack Ocean Additions.
 To visit any page, look at the sidebar.
