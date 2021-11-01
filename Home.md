@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/41960298/139723717-3a5f6119-9bf9-4c7c-b35f-7a4be35a617e.png)
+![](https://user-images.githubusercontent.com/41960298/139729946-dc760390-b62a-4780-8e58-c995d8e60341.png)
 
 If you wish to support the original creator(me, Primalugly) then upvote and download from the links here:
 https://www.planetminecraft.com/data-pack/ocean-additions/
