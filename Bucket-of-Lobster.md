@@ -1,4 +1,4 @@
-Lobster shell is a new item gained by right clicking a [Lobster](https://github.com/primalugly/Ocean-Additions/wiki/Lobster) with a [Bucket](https://minecraft.fandom.com/wiki/Bucket).
+Bucket of Lobster is a new item gained by right clicking a [Lobster](https://github.com/primalugly/Ocean-Additions/wiki/Lobster) with a [Bucket](https://minecraft.fandom.com/wiki/Bucket).
 
 ![](https://user-images.githubusercontent.com/41960298/133516297-58d3c9d5-c81e-4087-b2bf-b6c6f55a77e6.png)
 ***
