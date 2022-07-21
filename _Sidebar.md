@@ -15,6 +15,7 @@ Items
 * [Ocean King Armor](https://github.com/primalugly/Ocean-Additions/wiki/Ocean-King-Armor)
 * [Ocean King Armor Repair Kit](https://github.com/primalugly/Ocean-Additions/wiki/Ocean-King-Armor-Repair-Kit)
 * [Custom Music Discs](https://github.com/primalugly/Ocean-Additions/wiki/music-discs)
+* [Deep Sea Explorer Map](https://github.com/primalugly/Ocean-Additions/wiki/Deep-Sea-Explorer-Map)
 
 Other
 * [Installation](https://github.com/primalugly/Ocean-Additions/wiki/Installation)
