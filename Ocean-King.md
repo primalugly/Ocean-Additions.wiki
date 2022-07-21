@@ -21,19 +21,19 @@ The Ocean King has three different attacks that it can do.
 * **Flurry**:
 * * if a player is in a range of 3 blocks, the Ocean King will start its Flurry attack
 * * Launches 4 punches, with each punch it moves closer to the player
-* * Each punch has a base damage of 6 (3 hearts)
+* * Each punch has a base damage of 10 (5 hearts)
 
 
 * **Charged Punch**:
 * * if a player is in a range of 8-9 blocks, the Ocean King will start its Charged Punch attack
-* * Charges 1 punch which will move the Ocean King 7 blocks closer to the player and align itself with the player on the Y-axis
-* * The punch has a base damage of 15 (7.5 hearts)
+* * Charges 1 punch which will throw itself to the player
+* * The punch has a base damage of 18 (9 hearts)
 
 
 * **Charge**:
 * * if a player is in a range greater than 15 blocks, the Ocean King will start to charge at the player
 * * In this state the Ocean King's movement speed is more than doubled
-* * Once the player is in range the Ocean King will launch a swift punch with a base damage of 40 (20 hearts)
+* * Once the player is in range the Ocean King will launch a swift punch with a base damage of 60 (30 hearts)
 
 ![](https://user-images.githubusercontent.com/41960298/133695029-a59a23fb-8892-4786-bf95-5fde88e6d219.gif)
 
@@ -41,7 +41,7 @@ _Ocean King Flurry Attack_
 
 ***
 
-Upon death the ocean king will drop experience orbs totaling to ~300 experience points, additionally the Ocean King will drop 5 items, each of which having a 27% chance to be a [King's Claw](https://github.com/primalugly/Ocean-Additions/wiki/King's-claw) or an Armor piece of the [Ocean King Armor set](https://github.com/primalugly/Ocean-Additions/wiki/Ocean-King-Armor).
+Upon death the ocean king will drop experience orbs totaling to ~300 experience points, additionally the Ocean King will drop 5 items, each of which having a 27% chance to be a [King's Claw](https://github.com/primalugly/Ocean-Additions/wiki/King's-claw) or an Armor piece of the [Ocean King Armor set](https://github.com/primalugly/Ocean-Additions/wiki/Ocean-King-Armor). As of v2.0.0 the Ocean King can drop a [March of the Ocean King Music Disc](https://github.com/primalugly/Ocean-Additions/wiki/music_discs)
 
 *** 
 
