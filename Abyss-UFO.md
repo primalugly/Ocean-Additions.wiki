@@ -1,4 +1,4 @@
-![v2notice](https://user-images.githubusercontent.com/41960298/180160107-967ca01d-4f32-49b2-92a5-f94cfe07914d.png)
+![v2notice](https://user-images.githubusercontent.com/41960298/180162236-afd19860-0c81-4b6a-b6c9-1b674b2c4214.png)
 
 Abyss UFOs are structures that can be found randomly in any ocean biome, they spawn with two [Abyss Dwellers](https://github.com/primalugly/Ocean-Additions/wiki/Abyss-Dweller) and one chest.
 
