@@ -17,6 +17,10 @@ Items
 * [Custom Music Discs](https://github.com/primalugly/Ocean-Additions/wiki/music-discs)
 * [Deep Sea Explorer Map](https://github.com/primalugly/Ocean-Additions/wiki/Deep-Sea-Explorer-Map)
 
+Structures
+* [Abyss UFO](https://github.com/primalugly/Ocean-Additions/wiki/Abyss-UFO)
+* [Abyss Ship](https://github.com/primalugly/Ocean-Additions/wiki/Abyss-Ship)
+
 Other
 * [Installation](https://github.com/primalugly/Ocean-Additions/wiki/Installation)
 * [Commands](https://github.com/primalugly/Ocean-Additions/wiki/Commands)
