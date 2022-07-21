@@ -1,7 +1,4 @@
-
-![v2notice](https://user-images.githubusercontent.com/41960298/180157484-bad20208-01ac-4412-a12d-fac9cac6ab27.png)
-
-
+![v2notice](https://user-images.githubusercontent.com/41960298/180157685-55b8773b-dbbe-44d7-9039-e35c32c82795.png)
 
 # March of the Ocean King
 There are two Music Discs added, one of which is [March of the Ocean King](https://user-images.githubusercontent.com/41960298/133702661-3dd00926-3fd9-49b1-804d-e60cff34d66f.mp4) by Primalugly, the main theme heard in the [Ocean King battle](https://github.com/primalugly/Ocean-Additions/wiki/Ocean-King) and has a 20% chance to drop from the boss.
