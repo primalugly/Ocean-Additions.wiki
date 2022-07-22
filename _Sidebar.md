@@ -15,6 +15,7 @@ Items
 * [Eper Fruit Seeds](https://github.com/primalugly/Ocean-Additions/wiki/Eper-Fruit-Seeds)
 * [Eper Fruit Crop](https://github.com/primalugly/Ocean-Additions/wiki/Eper-Fruit-Seeds#eper-fruit-crop)
 * [Eper Fruit](https://github.com/primalugly/Ocean-Additions/wiki/Eper-Fruit)
+* [Abyss Dweller Spawn Egg](https://github.com/primalugly/Ocean-Additions/wiki/Abyss-Dweller-Spawn-Egg)
 * [Ocean Core](https://github.com/primalugly/Ocean-Additions/wiki/Ocean-Core)
 * [King's Claw](https://github.com/primalugly/Ocean-Additions/wiki/King's-Claw)
 * [Ocean King Armor](https://github.com/primalugly/Ocean-Additions/wiki/Ocean-King-Armor)
