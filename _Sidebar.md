@@ -3,6 +3,8 @@
 Mobs
 * [Lobster](https://github.com/primalugly/Ocean-Additions/wiki/Lobster)
 * [Ocean King](https://github.com/primalugly/Ocean-Additions/wiki/Ocean-King)
+* [Abyss Dweller](https://github.com/primalugly/Ocean-Additions/wiki/Abyss-Dweller)
+* [Colony Queen](https://github.com/primalugly/Ocean-Additions/wiki/Abyss-Dweller)
 
 Items
 * [Bucket of Lobster](https://github.com/primalugly/Ocean-Additions/wiki/Bucket-of-Lobster)
