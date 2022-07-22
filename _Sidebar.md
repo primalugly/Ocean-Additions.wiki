@@ -11,7 +11,7 @@ Items
 * [Boiled Lobster](https://github.com/primalugly/Ocean-Additions/wiki/Boiled-Lobster)
 * [Lobster Spawn Egg](https://github.com/primalugly/Ocean-Additions/wiki/Lobster-Spawn-Egg)
 * [Eper Fruit Seeds](https://github.com/primalugly/Ocean-Additions/wiki/Eper-Fruit-Seeds)
-* [Eper Fruit Crop](https://github.com/primalugly/Ocean-Additions/wiki/Eper-Fruit-Seeds#Eper-Fruit-Crop)
+* [Eper Fruit Crop](https://github.com/primalugly/Ocean-Additions/wiki/Eper-Fruit-Seeds#eper-fruit-crop)
 * [Eper Fruit](https://github.com/primalugly/Ocean-Additions/wiki/Eper-Fruit)
 * [Ocean Core](https://github.com/primalugly/Ocean-Additions/wiki/Ocean-Core)
 * [King's Claw](https://github.com/primalugly/Ocean-Additions/wiki/King's-Claw)
