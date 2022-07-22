@@ -13,4 +13,5 @@ Upon consumption the Eper Fruit restores 4 hunger(2 hunger haunches) along with 
 - Resistance II
 - Strength II
 - Weakness II
+
 for 20 seconds.
