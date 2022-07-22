@@ -10,7 +10,7 @@ If the [Colony Queen](https://github.com/primalugly/Ocean-Additions/wiki/Colony-
 
 ![colony_queen_vision](https://user-images.githubusercontent.com/41960298/180378542-fd0fe4f4-a86a-416b-9c6c-e47df3dbc8df.gif)
 
-_Note: The way the vision looks relies on the player's GUI scale setting along with the width of the client window_
+_Note: The way the vision looks relies on the player's GUI scale setting along with the width of the client window, the above was captured from GUI Scale 2 on a 1920x1080 window_
 
 
 
