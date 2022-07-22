@@ -9,6 +9,9 @@ They can be planted on Grass Blocks, Dirt, Course Dirt, Rooted Dirt and Farmland
 
 
 # Eper Fruit Crop
+Eper Fruit Crops have 6 stages of growth, at stage 5 they will provide a full harvest of 10-15 [Eper Fruit](https://github.com/primalugly/Ocean-Additions/wiki/Eper-Fruit) when broken, at stage 6 they will provide a mixed harvest of 9-13 [Eper Fruit](https://github.com/primalugly/Ocean-Additions/wiki/Eper-Fruit) and 0-5 [Rotten Eper Fruit](https://github.com/primalugly/Ocean-Additions/wiki/Rotten-Eper-Fruit)
+
+Every 2 and 1/2 minutes the eper fruit have a 22% chance of growing individually, this is increased to a 26% chance of growing if place on farmland.
 
 ![6 Stages of growth](https://user-images.githubusercontent.com/41960298/180352976-649f43f2-9d93-4f96-8c89-e4e00a24dc90.gif)
 
