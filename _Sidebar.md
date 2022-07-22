@@ -12,6 +12,7 @@ Items
 * [Lobster Meat](https://github.com/primalugly/Ocean-Additions/wiki/Lobster-Meat)
 * [Boiled Lobster](https://github.com/primalugly/Ocean-Additions/wiki/Boiled-Lobster)
 * [Lobster Spawn Egg](https://github.com/primalugly/Ocean-Additions/wiki/Lobster-Spawn-Egg)
+* [Biomechanical Scale](https://github.com/primalugly/Ocean-Additions/wiki/Biomechanical-Scale)
 * [Eper Fruit Seeds](https://github.com/primalugly/Ocean-Additions/wiki/Eper-Fruit-Seeds)
 * [Eper Fruit Crop](https://github.com/primalugly/Ocean-Additions/wiki/Eper-Fruit-Seeds#eper-fruit-crop)
 * [Eper Fruit](https://github.com/primalugly/Ocean-Additions/wiki/Eper-Fruit)
