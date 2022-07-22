@@ -6,4 +6,9 @@ Abyss Ships are structures that are found in Deep Ocean Biomes with use of a [De
 
 ***
 
+If the [Colony Queen](https://github.com/primalugly/Ocean-Additions/wiki/Colony-Queen) was not defeated prior, upon approaching the Abyss Ship in survival mode the player will be given a static vision of the [Colony Queen](https://github.com/primalugly/Ocean-Additions/wiki/Colony-Queen), afterwards having mining fatigue until the player exits the vicinity of the structure or kills the [Colony Queen](https://github.com/primalugly/Ocean-Additions/wiki/Colony-Queen) inside the structure.
+
+![colony_queen_vision](https://user-images.githubusercontent.com/41960298/180378542-fd0fe4f4-a86a-416b-9c6c-e47df3dbc8df.gif)
+
+
 
