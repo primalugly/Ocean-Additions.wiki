@@ -1,4 +1,4 @@
-Lobsters are a new passive mob that can be found in the same location as squids. They have a low amount of health and come in three color variations of Brown, Red, and Blue. 
+Lobsters are a new passive mob that can be found in the same location as squids or spawned with [Lobster Spawn Eggs](https://github.com/primalugly/Ocean-Additions/wiki/Lobster-Spawn-Egg). They have a low amount of health and come in three color variations of Brown, Red, and Blue. 
 ***
 On death they drop:
 * [Lobster Meat](https://github.com/primalugly/Ocean-Additions/wiki/Lobster-Meat)
