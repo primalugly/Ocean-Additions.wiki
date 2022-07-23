@@ -1,5 +1,3 @@
-![v2notice](https://user-images.githubusercontent.com/41960298/180348907-366429a0-6dd0-4664-81f8-4449d456f4cb.png)
-
 Biomechanical Scale is a new item dropped by [Abyss Dwellers](https://github.com/primalugly/Ocean-Additions/wiki/Abyss-Dweller).
 
 ![](https://user-images.githubusercontent.com/41960298/180374415-eb36b3fa-fea8-4cdd-9f8b-e64f3c1ceda3.png)
