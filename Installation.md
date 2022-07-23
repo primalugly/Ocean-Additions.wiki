@@ -1,6 +1,6 @@
-**WARNING: THIS DATAPACK ONLY WORKS FOR MINECRAFT : JAVA EDITION, THERE WILL NEVER BE A BEDROCK PORT OF THIS DATAPACK**
+**WARNING: THIS DATAPACK ONLY WORKS FOR MINECRAFT: JAVA EDITION, THERE WILL NEVER BE A BEDROCK PORT OF THIS DATAPACK**
 
-**WARNING: THIS DATAPACK WILL NEVER BE MADE AVALIBLE AS A MOD FOR FORGE OR FABRIC**
+**WARNING: THIS DATAPACK WILL NEVER BE MADE AVAILABLE AS A MOD FOR FORGE OR FABRIC**
 
 **WARNING: THIS DATAPACK ONLY WORKS FOR MINECRAFT : 1.17 OR NEWER VERSIONS**
 
@@ -12,7 +12,7 @@
 
 Download the newest version of **Ocean_Additions_Datapack.zip** and a Resourcepack.zip from [here](https://github.com/primalugly/Ocean-Additions/releases)
 
-**There are two different resource packs, one that supports emissive textures on custom entities and items and one that does not. The Emissive resource pack tends to break on lower-end hardware and systems that use Intel onboard CPUs. If you have a modern AMD or NVIDIA Graphics Card, install the Emissive resource pack, if you are unsure or the emissive resource pack does not work, install the non-Emissive Resourcepack. Both Resourcepacks support Emissive textures on the custom armor**
+**There are two different resource packs, one that supports emissive textures on custom entities and items and one that does not. The Emissive resource pack tends to break on lower-end hardware and systems that use Intel onboard graphics. If you have a modern AMD or NVIDIA Graphics Card, install the Emissive resource pack, if you are unsure or the emissive resource pack does not work, install the non-Emissive Resourcepack. Both Resourcepacks support Emissive textures on the custom armor**
 
 
 ***
