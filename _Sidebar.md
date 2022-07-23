@@ -21,6 +21,7 @@ Items
 * [King's Claw](https://github.com/primalugly/Ocean-Additions/wiki/King's-Claw)
 * [Ocean King Armor](https://github.com/primalugly/Ocean-Additions/wiki/Ocean-King-Armor)
 * [Ocean King Armor Repair Kit](https://github.com/primalugly/Ocean-Additions/wiki/Ocean-King-Armor-Repair-Kit)
+* [The Phaser Set](https://github.com/primalugly/Ocean-Additions/wiki/Phaser-Set)
 * [Phaser Armor Repair Kit](https://github.com/primalugly/Ocean-Additions/wiki/Phaser-Armor-Repair-Kit)
 * [Phaser Blade Sharpening Kit](https://github.com/primalugly/Ocean-Additions/wiki/Phaser-Blade-Sharpening-Kit)
 * [Custom Music Discs](https://github.com/primalugly/Ocean-Additions/wiki/music-discs)
