@@ -33,3 +33,9 @@ In the speed phase, the Colony Queen loses some attack power and armor while gai
 ***
 
 Upon death the Colony Queen will sink to the bottom of the arena, lifting the mining fatigue from the player, opening the entrance and the exit to the room below, and summoning experience orbs, totaling to 360 xp. Nearby players will gain the _Aliens_ achievement if they are near the Colony Queen when defeated.
+
+***
+
+![Colony Queen](https://user-images.githubusercontent.com/41960298/180624040-205c6402-13e2-45aa-b211-57457ae2affd.png)
+
+_Render of the Colony Queen_
