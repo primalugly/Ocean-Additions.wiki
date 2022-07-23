@@ -5,4 +5,4 @@ Phaser Blade Sharpening Kit is a new item found from various barrels in [Abyss U
 ![image](https://user-images.githubusercontent.com/41960298/180375166-570ee794-4925-40f3-aa61-21f43e6255f9.png)
 
 ***
-[Biomechanical Scales](https://github.com/primalugly/Ocean-Additions/wiki/Biomechanical-Scale) can be used to repair [The Phaser Blade](https://github.com/primalugly/Ocean-Additions/wiki/Phaser-Set#Blade) using the Phaser Blade Sharpening Kit at the cost of 2 EXP levels and 3 [Biomechanical Scales](https://github.com/primalugly/Ocean-Additions/wiki/Biomechanical-Scale) for 400 durability points repaired (1/4th of the Blade's max durability).
+[Biomechanical Scales](https://github.com/primalugly/Ocean-Additions/wiki/Biomechanical-Scale) can be used to repair [The Phaser Blade](https://github.com/primalugly/Ocean-Additions/wiki/Phaser-Set#blade) using the Phaser Blade Sharpening Kit at the cost of 2 EXP levels and 3 [Biomechanical Scales](https://github.com/primalugly/Ocean-Additions/wiki/Biomechanical-Scale) for 400 durability points repaired (1/4th of the Blade's max durability).
