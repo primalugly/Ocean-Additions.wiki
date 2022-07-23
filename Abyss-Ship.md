@@ -39,4 +39,9 @@ The treasure room contains 6-7 Barrels that cannot be opened unless the Colony Q
 
 ***
 
+Below the treasure room is the basement, containing 2 barrels that have the same loot as the basements on the ring, and a chest in the center containing 9 [Eper Fruit](https://github.com/primalugly/Ocean-Additions/wiki/Eper-Fruit) or [Rotten Eper Fruit](https://github.com/primalugly/Ocean-Additions/wiki/Rotten-Eper-Fruit) and 2 [Eper Fruit Seeds](https://github.com/primalugly/Ocean-Additions/wiki/Eper-Fruit-Seeds), the only natural source of the seeds for the player.
+
+![](https://user-images.githubusercontent.com/41960298/180593954-a8d6cf73-6d80-4a2d-8e47-f9742d12fd7b.png)
+
+
 
