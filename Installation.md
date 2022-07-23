@@ -10,7 +10,10 @@
 
 ***
 
-Download the newest version of **Ocean_Additions_Datapack.zip** and **Ocean_Additions_Resourcepack.zip** from [here](https://github.com/primalugly/Ocean-Additions/releases)
+Download the newest version of **Ocean_Additions_Datapack.zip** and a Resourcepack.zip from [here](https://github.com/primalugly/Ocean-Additions/releases)
+
+**There are two different resource packs, one that supports emissive textures on custom entities and items and one that does not. The Emissive resource pack tends to break on lower-end hardware and systems that use Intel onboard CPUs. If you have a modern AMD or NVIDIA Graphics Card, install the Emissive resource pack, if you are unsure or the emissive resource pack does not work, install the non-Emissive Resourcepack. Both Resourcepacks support Emissive textures on the custom armor**
+
 
 ***
 For a server or already created world:
@@ -25,7 +28,7 @@ For a new world, click the Data Packs button on the world creation menu and **Op
 ***
 Resource Pack Installation:
 
-In game, click the **Options** button then the **Resource Packs...** button. Click the **Open Pack Folder**, drag **Ocean_Additions_Resourcepack.zip** into the opened folder and return to minecraft to add **Ocean_Additions_Resourcepack.zip** to the **Selected** column.
+In game, click the **Options** button then the **Resource Packs...** button. Click the **Open Pack Folder**, drag the downloaded Resourcepack into the opened folder and return to minecraft to add **Ocean_Additions_Resourcepack** to the **Selected** column.
 
 ***
 To check to make sure everything is correctly installed, enter the world and open the Advancements tab from the Game Menu, click the tab that has the green book/ the tab that is labeled Installed Datapacks, if the icon below is seen, the datapack is installed.
