@@ -30,3 +30,13 @@ Upon entering the top hole present in the center of the Abyss Ship, the player w
 When the player approaches the sleeping [Colony Queen](https://github.com/primalugly/Ocean-Additions/wiki/Colony-Queen) in the center of the arena in Creative, Survival, or Adventure mode the [Colony Queen](https://github.com/primalugly/Ocean-Additions/wiki/Colony-Queen) will wake up and the fight will start, sealing off the exit from the Arena. If the player dies or exits through any methods, the entrance will open again and the [Colony Queen](https://github.com/primalugly/Ocean-Additions/wiki/Colony-Queen) will be back in the sleeping state. If the [Colony Queen](https://github.com/primalugly/Ocean-Additions/wiki/Colony-Queen) is defeated the treasure room directly below will be open and the chests in said room unlocked.
 
 ![](https://user-images.githubusercontent.com/41960298/180593570-7891dbd0-86f9-4526-bb0a-8033284dc49a.png)
+
+***
+
+The treasure room contains 6-7 Barrels that cannot be opened unless the Colony Queen Above is defeated, there will always be 6 barrels containing one piece of the entire [Phaser Set](https://github.com/primalugly/Ocean-Additions/wiki/Phaser-Set) in each along with [Biomechanical Scales](https://github.com/primalugly/Ocean-Additions/wiki/Biomechanical-Scale), Iron Nuggets, and Gold Nuggets. Each Abyss Ship has a 1/3 chance of spawning a barrel in the center of the treasure room containing an [Aiónios Thánatos Music Disc](https://github.com/primalugly/Ocean-Additions/wiki/music-discs#ai%C3%B3nios-th%C3%A1natos) along with the basic loot found in the other barrels
+
+![](https://user-images.githubusercontent.com/41960298/180593725-9f5e5453-3da8-4006-a927-d44a7a3990a6.png)
+
+***
+
+
