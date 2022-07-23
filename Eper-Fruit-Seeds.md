@@ -1,6 +1,6 @@
 # Item
 Eper Fruit Seeds are a plantable item that grows [Eper Fruit Crops](https://github.com/primalugly/Ocean-Additions/wiki/Eper-Fruit-Seeds#Eper-Fruit-Crop)
-They can be planted on Grass Blocks, Dirt, Coarse Dirt, Rooted Dirt and Farmland. They can only be gained via commands or the bottom of an [Abyss Ship](https://github.com/primalugly/Ocean-Additions/wiki/Abyss-Ship)
+They can be planted on Grass Blocks, Dirt, Coarse Dirt, Rooted Dirt, and Farmland. They can only be gained via commands or the bottom of an [Abyss Ship](https://github.com/primalugly/Ocean-Additions/wiki/Abyss-Ship)
 
 ![](https://user-images.githubusercontent.com/41960298/180351086-084c2fc0-9802-48fd-b65d-48fc0b415ac8.png)
 
