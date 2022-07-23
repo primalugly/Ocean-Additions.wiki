@@ -51,3 +51,12 @@ Total:
 * Offense: 12 Armor, 0 Armor Toughness, +80% Attack Damage, -20% Attack Speed
 * Speed  : 7 Armor, 0 Armor Toughness, +40% Speed, +80% Attack Speed, -40% Attack Damage
 
+***
+# Blade
+The Phaser Blade has 7 Attack Damage (1 attack point more than an Iron Sword) and 1.6 Attack Speed (-2.4 Base, same as every sword). The Phaser Blade Shines most when in a phase, with every hit of the blade, a specific stat related to the current phase goes up until the phase timer runs out.
+
+* Defense: +1 Armor Toughness on each hit
+* Offense: +.5 Attack Damage on each hit
+* Speed: +.007 Speed on each hit
+
+***
