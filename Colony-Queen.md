@@ -1,5 +1,3 @@
-![v2notice](https://user-images.githubusercontent.com/41960298/180623485-51eaae51-9b08-4894-8802-e6aca3a0941e.png)
-
 The Colony Queen is a new boss mob that can be found in an [Abyss Ship](https://github.com/primalugly/Ocean-Additions/wiki/Abyss-Ship)
 
 ![](https://user-images.githubusercontent.com/41960298/180623263-5cfb206a-daf4-427d-829a-04e0ece1db81.png)
