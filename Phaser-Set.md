@@ -4,6 +4,7 @@
 The Phaser set is a new item set gained from the [Abyss Ship](https://github.com/primalugly/Ocean-Additions/wiki/Abyss-Ship). The Armor can be repaired with the [Phaser Armor Repair Kit](https://github.com/primalugly/Ocean-Additions/wiki/Phaser-Armor-Repair-Kit) and the Blade can be repaired with the [Phaser Blade Sharpening Kit](https://github.com/primalugly/Ocean-Additions/wiki/Phaser-Blade-Sharpening-Kit).
 
 ![](https://user-images.githubusercontent.com/41960298/180624308-e09e7aeb-b288-4e7c-bb57-a32b3047628a.png)
+
 _Every phase of the Phaser Set_
 
 ***
