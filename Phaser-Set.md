@@ -59,4 +59,6 @@ The Phaser Blade has 7 Attack Damage (1 attack point more than an Iron Sword) an
 * Offense: +.5 Attack Damage on each hit
 * Speed: +.007 Speed on each hit
 
+![](https://user-images.githubusercontent.com/41960298/180625047-3c481ecf-cd0f-461e-9bbf-1b2849b0e41b.gif)
+
 ***
