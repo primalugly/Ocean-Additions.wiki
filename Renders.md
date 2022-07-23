@@ -16,7 +16,7 @@ V1 Renders
 ![ocean_additions_thumbnail](https://user-images.githubusercontent.com/41960298/133705054-212cb33b-503b-4cad-bffa-4fc259219ff3.png)
 
 ***
-V2 (unreleased) Renders
+V2 Renders
 
 ![Abyss Dweller](https://user-images.githubusercontent.com/41960298/149444153-56240733-cc1b-4d98-a7d2-62517773bbde.png)
 
@@ -27,7 +27,5 @@ V2 (unreleased) Renders
 ![v2promo1920x1080](https://user-images.githubusercontent.com/41960298/180163151-2c58e028-c136-4b2c-88ad-03f50c033435.png)
 
 ![v2+v1promo1920x1920](https://user-images.githubusercontent.com/41960298/180162916-2777f4db-a710-4d24-9064-246f7cd81778.png)
-
-
 
 ***
