@@ -12,5 +12,12 @@ If the [Colony Queen](https://github.com/primalugly/Ocean-Additions/wiki/Colony-
 
 _Note: The way the vision looks relies on the player's GUI scale setting along with the width of the client window, the above was captured from GUI Scale 2 on a 1920x1080 window_
 
+***
+
+On the outset of the main part of the Abyss Ship is a ring made of Prismarine Bricks, Dark Prismarine and Deepslate Tiles, which makes a complete loop and connects to itself, beneath  each 4th of the ring a basement is present that contains [Abyss Dwellers](https://github.com/primalugly/Ocean-Additions/wiki/Abyss-Dweller) and 1-2 barrels containing 5-15 Iron Nuggets, 3 [Biomechanical Scales](https://github.com/primalugly/Ocean-Additions/wiki/Biomechanical-Scale) a 1/3 chance of a [Phaser Blade Sharpening Kit](https://github.com/primalugly/Ocean-Additions/wiki/Phaser-Blade-Sharpening-Kit) or a [Phaser Armor Repair Kit](https://github.com/primalugly/Ocean-Additions/wiki/Phaser-Armor-Repair-Kit) and 0-4 [Eper Fruit](https://github.com/primalugly/Ocean-Additions/wiki/Eper-Fruit) or 0-4 [Rotten Eper Fruit](https://github.com/primalugly/Ocean-Additions/wiki/Rotten-Eper-Fruit)
+
+![](https://user-images.githubusercontent.com/41960298/180592892-ba7a7450-73ce-4960-8f31-4fd285ae4fd0.png)
+_Example of Ring Basement_
+
 
 
