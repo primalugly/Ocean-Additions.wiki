@@ -19,5 +19,10 @@ On the outset of the main part of the Abyss Ship is a ring made of Prismarine Br
 ![](https://user-images.githubusercontent.com/41960298/180592892-ba7a7450-73ce-4960-8f31-4fd285ae4fd0.png)
 _Example of Ring Basement_
 
+***
+
+Upon entering the top hole present in the center of the main part of the Abyss Ship, the player will enter a series of enclosed tube-like rooms that quickly lead directly to the Arena of the [Colony Queen](https://github.com/primalugly/Ocean-Additions/wiki/Colony-Queen)
+
+![image](https://user-images.githubusercontent.com/41960298/180593357-bdb0422a-3e47-4d55-a64f-419a0f85ccb9.png)
 
 
