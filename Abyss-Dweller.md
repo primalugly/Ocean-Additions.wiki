@@ -1,5 +1,3 @@
-![v2notice](https://user-images.githubusercontent.com/41960298/180162236-afd19860-0c81-4b6a-b6c9-1b674b2c4214.png)
-
 Abyss Dwellers are a hostile mob that can be found in specific areas of [Abyss Ships](https://github.com/primalugly/Ocean-Additions/wiki/Abyss-Ships), [Abyss UFOs](https://github.com/primalugly/Ocean-Additions/wiki/Abyss-UFO) summoned by the [Colony Queen in Defense Phase](https://github.com/primalugly/Ocean-Additions/wiki/Colony-Queen#Phases) or spawned with [Abyss Dweller Spawn Eggs](https://github.com/primalugly/Ocean-Additions/wiki/Abyss-Dweller-Spawn-Egg)
 
 ***
