@@ -4,7 +4,7 @@ On death they drop:
 * [Lobster Meat](https://github.com/primalugly/Ocean-Additions/wiki/Lobster-Meat)
 * [Lobster Shell](https://github.com/primalugly/Ocean-Additions/wiki/Lobster-Shell)
 
-If they are killed via a magmablock underwater, they will instead drop:
+If they are killed via a magmablock underwater, burn, or a player using fire aspect, they will instead drop:
 * [Boiled Lobster](https://github.com/primalugly/Ocean-Additions/wiki/Boiled-Lobster)
 * [Lobster Shell](https://github.com/primalugly/Ocean-Additions/wiki/Lobster-Shell)
 ***
